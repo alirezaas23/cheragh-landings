@@ -1,0 +1,18 @@
+@import "variables.less";
+
+//#region Centered Div
+
+.centered-div {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+
+	@media (max-width: 768px) {
+		position: static;
+		transform: none;
+		margin-top: 20px;
+		width: 100%;
+	}
+}
+
+//#endregion

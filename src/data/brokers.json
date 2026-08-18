@@ -1,0 +1,764 @@
+[
+  {
+    "name": "Opofinance",
+    "value": "opofinance",
+    "imageName": "opofinance.png",
+    "brokerCodeTitle": "Client ID",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "128161",
+    "registerLink": "https://client.opofinance.com/register/?lid=3099&pid=128161",
+    "irRegisterLink": "https://client.opo.finance/register/?lid=6329&pid=128161",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/qoHiphAqq4g",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/jfT5F/vt/frame",
+    "desktopTutorialName": "opofinance-desktop.mp4",
+    "mobileTutorialName": "opofinance-mobile.mp4",
+    "desktopEditTutorialName": "opofinance-desktop.mp4",
+    "mobileEditTutorialName": "opofinance-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "EPlanet",
+    "value": "eplanet",
+    "imageName": "eplanet.jpg",
+    "brokerCodeTitle": "کد بروکر",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "440591",
+    "registerLink": "https://my.eplanetbrokers.com/en/auth/sign-up?lid=7848&pid=440591",
+    "irRegisterLink": "https://Client.eplanetbrokers.com/fa/auth/sign-up?lid=7848&pid=440591",
+    "message": null,
+    "youtubeLink": "",
+    "aparatLink": "",
+    "desktopTutorialName": "eplanet-desktop.mp4",
+    "mobileTutorialName": "eplanet-mobile.mp4",
+    "desktopEditTutorialName": "eplanet-desktop.mp4",
+    "mobileEditTutorialName": "eplanet-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "GreenUp24",
+    "value": "greenup24",
+    "imageName": "greenup24.png",
+    "brokerCodeTitle": "Client Id",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "Cheragh",
+    "registerLink": "https://greenup24.com/register?referral-code=cheragh",
+    "irRegisterLink": "https://ir-client.greenup24.com/fa/register?referral-code=cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/a5-6txy5Qbs",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/oey1e2y/vt/frame",
+    "desktopTutorialName": "greenup24-desktop.mp4",
+    "mobileTutorialName": "greenup24-mobile.mp4",
+    "desktopEditTutorialName": "greenup24-desktop.mp4",
+    "mobileEditTutorialName": "greenup24-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "vittaverse",
+    "value": "vittaverse",
+    "imageName": "vittaverse.svg",
+    "brokerCodeTitle": "شناسه مشتری",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "273325",
+    "registerLink": "https://login.vittaverse.com/links/go/1300",
+    "irRegisterLink": "https://client.vtvco.com/links/go/1300",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/QY_vmv1nJVs",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/flt59li/vt/frame",
+    "desktopTutorialName": "vittaverse-desktop.mp4",
+    "mobileTutorialName": "vittaverse-mobile.mp4",
+    "desktopEditTutorialName": "vittaverse-desktop.mp4",
+    "mobileEditTutorialName": "vittaverse-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "AM Trading",
+    "value": "amarkets",
+    "imageName": "amarkets.png",
+    "brokerCodeTitle": "شماره کیف پول",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "CHERAGH",
+    "registerLink": "https://fa.amarketsworld.com/sign-up/real-persian/?g=CHERAGH",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/QPo9cl9VoW8?si=1jsulKPpFCvJbtZG",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/yGc7r/vt/frame",
+    "desktopTutorialName": "amarkets-desktop.mp4",
+    "mobileTutorialName": "amarkets-mobile.mp4",
+    "desktopEditTutorialName": "amarkets-desktop.mp4",
+    "mobileEditTutorialName": "amarkets-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Lite Forex",
+    "value": "lite forex",
+    "imageName": "liteforex.png",
+    "brokerCodeTitle": "کد مشتری",
+    "type": "broker",
+    "cabinCode": "334483",
+    "referralCode": "709928851",
+    "registerLink": "https://www.litefinance.org/fa/?uid=709928851&cid=334483",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/Q4YyVkxftno?si=ookX-WoFi5rsXi6c",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/7MLkp/vt/frame",
+    "desktopTutorialName": "desktop.mp4",
+    "mobileTutorialName": "litefinance-mobile.mp4",
+    "desktopEditTutorialName": "litefinance-desktop.mp4",
+    "mobileEditTutorialName": "litefinance-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Alpari",
+    "value": "alpari",
+    "imageName": "alpari.png",
+    "brokerCodeTitle": "کد کابین شخصی",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "64250",
+    "registerLink": "https://alparireg.com/?Referral=64250",
+    "irRegisterLink": "https://trade.alpariforexfa.org/signup?Referral=64250",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/ZpA6bmdLrsY?si=JeI0LLqmaWu8lG4X",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/wenJg/vt/frame",
+    "desktopTutorialName": "alpari-desktop.mp4",
+    "mobileTutorialName": "alpari-mobile.mp4",
+    "desktopEditTutorialName": "alpari-desktop.mp4",
+    "mobileEditTutorialName": "alpari-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "WM Markets",
+    "value": "wm markets",
+    "imageName": "wm-markets.png",
+    "brokerCodeTitle": "ایمیل",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://km.mywmportal.com/?pt=42112",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/uUPJtF0PUwY?si=ElR9ZVX6EZkuIZub",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/ykq8id8/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "CapitalXtend",
+    "value": "capitalxtend",
+    "imageName": "capitalxtend.png",
+    "brokerCodeTitle": "ID",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "3265",
+    "registerLink": "https://capitalxtend-irn.com/register?referral=3265",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/21sAUnJkt4Q?si=sNAeDDYHMQRivivo",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/nEKfe/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "IFC Markets",
+    "value": "ifc markets",
+    "imageName": "ifcmarkets.png",
+    "brokerCodeTitle": "ایمیل",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": null,
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/2nAyNIct_Lg?si=Y8KGUIUomw6v4ndX",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/Stkzo/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Wingo",
+    "value": "wingo",
+    "imageName": "wingo.png",
+    "brokerCodeTitle": "شماره حساب",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "10364",
+    "registerLink": "https://client.wingomarkets.com/links/go/21",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/hvd1CONQTPU?si=d1pq-yXYIMl73Sah",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/Jq19m/vt/frame",
+    "desktopTutorialName": "wingo-desktop.mp4",
+    "mobileTutorialName": "wingo-mobile.mp4",
+    "desktopEditTutorialName": "wingo-desktop.mp4",
+    "mobileEditTutorialName": "wingo-mobile.mp4",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Errante",
+    "value": "errante",
+    "imageName": "errante.jpg",
+    "brokerCodeTitle": "شماره مشتری",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://errante.net/fa/?lid=786&pid=30023",
+    "message": "جهت تغییر کد ریفرال، با ایمیلی که در بروکر Errante ثبت نام کرده‌اید، به ایمیل پشتیبانی (support@errante.com) متن زیر را ارسال کنید‌ : Please place me under IB with ID number (83892)",
+    "youtubeLink": "https://www.youtube.com/embed/9YHTT40_ecc",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/UnoB9/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Hycm",
+    "value": "hycm",
+    "imageName": "hycm.png",
+    "brokerCodeTitle": "ایمیل",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "116307",
+    "registerLink": "https://my.hyfx.org/fa/register?campaignid=7013z0000020nqA&utm_source=affiliate&utm_medium=affiliate&utm_campaign=116307&a_aid=116307&clickid=EVAyAmo0JcPE&eaid=116307",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/rAmihQxtcGg?si=9NNpIB4oRftYuBau",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/X1Mqp/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Ingot",
+    "value": "ingot",
+    "imageName": "ingot.jpg",
+    "brokerCodeTitle": "ایمیل",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "cheragh_trade@gmail.com",
+    "registerLink": "https://ingot.cxclick.com/visit/?bta=35207&brand=ingotbrokers&afp=landing_cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/MwuMre2OqHg?si=-NV8--lWyfOFIhav",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/x5611l1/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "XChief",
+    "value": "xchief",
+    "imageName": "xchief.jpg",
+    "brokerCodeTitle": "شناسه کاربر",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "cheragh",
+    "registerLink": "https://my.xchief.com/registration/?a=cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/3jhc6S33KB8?si=ihWhWM48VRM0LbTk",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/kdj13wx/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Orbex",
+    "value": "orbex",
+    "imageName": "orbex.png",
+    "brokerCodeTitle": "شماره کابین",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "335975",
+    "registerLink": "https://orbexforex.com/?login=335975",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/1Emr49Q5qXg?si=4a7NLHhbPydvW19a",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/dqzzvnw/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "Arongroups",
+    "value": "arongroups",
+    "imageName": "arongroups.jpg",
+    "brokerCodeTitle": "ایمیل",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "cheragh.trade@gmail.com",
+    "registerLink": null,
+    "message": null,
+    "youtubeLink": "",
+    "aparatLink": "",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": false,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": false,
+        "hasChangeCode": true
+      }
+    ]
+  },
+  {
+    "name": "LBank",
+    "value": "lbank",
+    "imageName": "lbank.png",
+    "brokerCodeTitle": "کد UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.lbank.com/login?icode=3TO11",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/yySHw4_ZduI?si=98mR8fknbf21r9Dz",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/wvzg7jg/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Bitunix",
+    "value": "bitunix",
+    "imageName": "bitunix.png",
+    "brokerCodeTitle": "کد UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.bitunix.com/register?vipCode=cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/b4TyMgg_sM8?si=3zyEM4xv5wN5tly-",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/cqeq56t/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Toobit",
+    "value": "toobit",
+    "imageName": "toobit.png",
+    "brokerCodeTitle": "کد UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.toobit.com/en-US/register?invite_code=WlEchM",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/u8FDHPZg1_s?si=BwyRxNKko-7n6wCA",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/jvqegg3/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Coinex",
+    "value": "coinex",
+    "imageName": "coinex.png",
+    "brokerCodeTitle": "UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.coinex.com/register?rc=cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/8iX3L8PDXfo?si=XP8zfssN3f-lPZx-",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/z41799q/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "MEXC",
+    "value": "mexc",
+    "imageName": "mexc.png",
+    "brokerCodeTitle": "کد UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.mexc.com/register?inviteCode=mexc-cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/uGPxj9H7zUo?si=cYyyI1ob-jCahwlE",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/h33sp7q/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Ourbit",
+    "value": "ourbit",
+    "imageName": "ourbit.png",
+    "brokerCodeTitle": "کد کاربر",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": null,
+    "registerLink": "https://www.ourbit.com/register?inviteCode=cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/dpSsaFJ1LQ0",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/plk9u28/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "ourbit-desktop.mp4",
+    "mobileEditTutorialName": "ourbit-mobile.mp4",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Moneta Markets",
+    "value": "moneta markets",
+    "imageName": "moneta-markets.webp",
+    "brokerCodeTitle": "کد UID",
+    "type": "x-change",
+    "cabinCode": null,
+    "referralCode": "7743395",
+    "registerLink": "https://www.mexc.com/register?inviteCode=mexc-cheragh",
+    "message": null,
+    "youtubeLink": "https://www.youtube.com/embed/uGPxj9H7zUo?si=cYyyI1ob-jCahwlE",
+    "aparatLink": "https://www.aparat.com/video/video/embed/videohash/h33sp7q/vt/frame",
+    "desktopTutorialName": "",
+    "mobileTutorialName": "",
+    "desktopEditTutorialName": "",
+    "mobileEditTutorialName": "",
+    "categories": [
+      {
+        "category": "crypto",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": false
+      }
+    ]
+  },
+  {
+    "name": "Exness",
+    "value": "exness",
+    "imageName": "exness.png",
+    "brokerCodeTitle": "کد بروکر",
+    "type": "broker",
+    "cabinCode": null,
+    "referralCode": "0y03w33t5o",
+    "registerLink": "https://one.exnessonelink.com/boarding/sign-up/a/0y03w33t5o",
+    "message": null,
+    "youtubeLink": null,
+    "aparatLink": null,
+    "desktopTutorialName": null,
+    "mobileTutorialName": null,
+    "desktopEditTutorialName": null,
+    "mobileEditTutorialName": null,
+    "categories": [
+      {
+        "category": "expert",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "forex",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      },
+      {
+        "category": "live",
+        "order": 1,
+        "hasRegister": true,
+        "hasChangeCode": true
+      }
+    ]
+  }
+]

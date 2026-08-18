@@ -1,0 +1,10 @@
+<svg width="37" height="37" viewBox="0 0 37 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="18.1619" cy="18.0017" r="13.5056" stroke="#B4C0C6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.929 23.2397L13.7105 19.227L10.22 18.1376C10.0398 18.0823 9.91454 17.9185 9.90844 17.7301C9.90233 17.5416 10.0167 17.3701 10.193 17.3032L23.4751 12.1801C23.7009 12.0942 23.9556 12.1377 24.1402 12.2936C24.3248 12.4496 24.4103 12.6934 24.3634 12.9304L22.132 23.4468C22.0714 23.7351 21.8681 23.9727 21.5927 24.0772C21.3172 24.1816 21.0075 24.1386 20.7709 23.963L17.6016 21.622L15.7333 23.4408C15.6123 23.5584 15.439 23.6051 15.2752 23.5642C15.1114 23.5232 14.9805 23.4005 14.929 23.2397Z" fill="url(#paint0_linear_4845_23474)" stroke="#121618" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<defs>
+<linearGradient id="paint0_linear_4845_23474" x1="9.9082" y1="18.135" x2="24.3761" y2="18.135" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FCD610"/>
+<stop offset="1" stop-color="#FCE610"/>
+</linearGradient>
+</defs>
+</svg>

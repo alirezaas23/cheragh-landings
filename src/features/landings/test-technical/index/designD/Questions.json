@@ -1,0 +1,598 @@
+{
+	"questions": [
+		{
+			"id": 1,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Forex-bs-1.png",
+			"correctAnswerId": 2,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 2,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 2,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 2,
+			"stringId": "market",
+			"question": "دوست داری تست چارت‌ها برای کدام بازار باشد؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "forex",
+					"title": "Forex (طلا، EUR/USD)",
+					"nextId": 3,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"key": "crypto",
+					"title": "Crypto (کریپتو)",
+					"nextId": 12,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 3,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Forex-bs-2.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 4,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 4,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 4,
+			"stringId": "max_sl",
+			"question": "معمولاً حداکثر چند استاپ‌لاس (SL) پشت سر هم می‌خوری و بعدش ترید را متوقف می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "2",
+					"title": "۲ تا",
+					"nextId": 5,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"key": "3",
+					"title": "۳ تا",
+					"nextId": 5,
+					"score": 2
+				},
+				{
+					"id": 3,
+					"key": "5",
+					"title": "۵ تا",
+					"nextId": 5,
+					"score": 5
+				},
+				{
+					"id": 4,
+					"key": "no_limit",
+					"title": "محدودیتی ندارم",
+					"nextId": 5,
+					"score": 7
+				}
+			]
+		},
+		{
+			"id": 5,
+			"stringId": "experience",
+			"question": "چند سال سابقه ترید در بازار واقعی داری؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<1",
+					"title": "کمتر از ۱ سال",
+					"nextId": 6,
+					"score": 4
+				},
+				{
+					"id": 2,
+					"key": "2",
+					"title": "حدود ۲ سال",
+					"nextId": 6,
+					"score": 2
+				},
+				{
+					"id": 3,
+					"key": "4",
+					"title": "حدود ۴ سال",
+					"nextId": 6,
+					"score": 1
+				},
+				{
+					"id": 4,
+					"key": ">4",
+					"title": "بیشتر از ۴ سال",
+					"nextId": 6,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 6,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Forex-bs-3.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 7,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 7,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 7,
+			"stringId": "hours",
+			"question": "به‌طور میانگین روزانه چند ساعت ترید می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<1",
+					"title": "تفریحی، کمتر از ۱ ساعت",
+					"nextId": 8,
+					"score": 1
+				},
+				{
+					"id": 2,
+					"key": "2-3",
+					"title": "حدود ۲ تا ۳ ساعت",
+					"nextId": 8,
+					"score": 0
+				},
+				{
+					"id": 3,
+					"key": "4",
+					"title": "شغل اصلی‌ام است، حدود ۴ ساعت",
+					"nextId": 8,
+					"score": 1
+				},
+				{
+					"id": 4,
+					"key": "8",
+					"title": "تقریبا کل روز پای چارت هستم (حدود ۸ ساعت)",
+					"nextId": 8,
+					"score": 3
+				}
+			]
+		},
+		{
+			"id": 8,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Forex-bs-4.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 9,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 9,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 9,
+			"stringId": "risk_per_trade",
+			"question": "فرض کن ۱۰۰۰ دلار موجودی حساب داری، روی هر پوزیشن معمولاً چند دلار ریسک (SL) می‌گذاری؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "5",
+					"title": "۵ دلار",
+					"nextId": 10,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"key": "10",
+					"title": "۱۰ دلار",
+					"nextId": 10,
+					"score": 1
+				},
+				{
+					"id": 3,
+					"key": "50",
+					"title": "۵۰ دلار",
+					"nextId": 10,
+					"score": 5
+				},
+				{
+					"id": 4,
+					"key": "no_sl",
+					"title": "استاپ‌لاس ثابت نمی‌گذارم",
+					"nextId": 10,
+					"score": 7
+				}
+			]
+		},
+		{
+			"id": 10,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Forex-bs-5.png",
+			"correctAnswerId": 2,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 11,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 11,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 11,
+			"stringId": "capital",
+			"question": "معمولاً با چه حجم سرمایه‌ای ترید می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<500",
+					"title": "کمتر از ۵۰۰ دلار",
+					"nextId": null,
+					"score": 3
+				},
+				{
+					"id": 2,
+					"key": "500-2000",
+					"title": "۵۰۰ تا ۲۰۰۰ دلار",
+					"nextId": null,
+					"score": 1
+				},
+				{
+					"id": 3,
+					"key": "2000-10000",
+					"title": "۲۰۰۰ تا ۱۰,۰۰۰ دلار",
+					"nextId": null,
+					"score": 0
+				},
+				{
+					"id": 4,
+					"key": ">10000",
+					"title": "بیشتر از ۱۰,۰۰۰ دلار",
+					"nextId": null,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 12,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Crypto-bs-1.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 13,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 13,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 13,
+			"stringId": "max_sl",
+			"question": "معمولاً حداکثر چند استاپ‌لاس (SL) پشت سر هم می‌خوری و بعدش ترید را متوقف می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "2",
+					"title": "۲ تا",
+					"nextId": 14,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"key": "3",
+					"title": "۳ تا",
+					"nextId": 14,
+					"score": 2
+				},
+				{
+					"id": 3,
+					"key": "5",
+					"title": "۵ تا",
+					"nextId": 14,
+					"score": 5
+				},
+				{
+					"id": 4,
+					"key": "no_limit",
+					"title": "محدودیتی ندارم",
+					"nextId": 14,
+					"score": 7
+				}
+			]
+		},
+		{
+			"id": 14,
+			"stringId": "experience",
+			"question": "چند سال سابقه ترید در بازار واقعی داری؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<1",
+					"title": "کمتر از ۱ سال",
+					"nextId": 15,
+					"score": 4
+				},
+				{
+					"id": 2,
+					"key": "2",
+					"title": "حدود ۲ سال",
+					"nextId": 15,
+					"score": 2
+				},
+				{
+					"id": 3,
+					"key": "4",
+					"title": "حدود ۴ سال",
+					"nextId": 15,
+					"score": 1
+				},
+				{
+					"id": 4,
+					"key": ">4",
+					"title": "بیشتر از ۴ سال",
+					"nextId": 15,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 15,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Crypto-bs-2.png",
+			"correctAnswerId": 2,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 16,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 16,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 16,
+			"stringId": "hours",
+			"question": "به‌طور میانگین روزانه چند ساعت ترید می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<1",
+					"title": "تفریحی، کمتر از ۱ ساعت",
+					"nextId": 17,
+					"score": 1
+				},
+				{
+					"id": 2,
+					"key": "2-3",
+					"title": "حدود ۲ تا ۳ ساعت",
+					"nextId": 17,
+					"score": 0
+				},
+				{
+					"id": 3,
+					"key": "4",
+					"title": "شغل اصلی‌ام است، حدود ۴ ساعت",
+					"nextId": 17,
+					"score": 1
+				},
+				{
+					"id": 4,
+					"key": "8",
+					"title": "تقریبا کل روز پای چارت هستم (حدود ۸ ساعت)",
+					"nextId": 17,
+					"score": 3
+				}
+			]
+		},
+		{
+			"id": 17,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Crypto-bs-3.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 18,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 18,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 18,
+			"stringId": "risk_per_trade",
+			"question": "فرض کن ۱۰۰۰ دلار موجودی حساب داری، روی هر پوزیشن معمولاً چند دلار ریسک (SL) می‌گذاری؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "5",
+					"title": "۵ دلار",
+					"nextId": 19,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"key": "10",
+					"title": "۱۰ دلار",
+					"nextId": 19,
+					"score": 1
+				},
+				{
+					"id": 3,
+					"key": "50",
+					"title": "۵۰ دلار",
+					"nextId": 19,
+					"score": 5
+				},
+				{
+					"id": 4,
+					"key": "no_sl",
+					"title": "استاپ‌لاس ثابت نمی‌گذارم",
+					"nextId": 19,
+					"score": 7
+				}
+			]
+		},
+		{
+			"id": 19,
+			"question": "اینجا پوزیشنِ buy می‌گیری یا sell؟",
+			"imageName": "Crypto-bs-4.png",
+			"correctAnswerId": 1,
+			"answers": [
+				{
+					"id": 1,
+					"title": "Buy",
+					"nextId": 20,
+					"score": 0
+				},
+				{
+					"id": 2,
+					"title": "Sell",
+					"nextId": 20,
+					"score": 0
+				}
+			]
+		},
+		{
+			"id": 20,
+			"stringId": "capital",
+			"question": "معمولاً با چه حجم سرمایه‌ای ترید می‌کنی؟",
+			"imageName": null,
+			"answers": [
+				{
+					"id": 1,
+					"key": "<500",
+					"title": "کمتر از ۵۰۰ دلار",
+					"nextId": null,
+					"score": 3
+				},
+				{
+					"id": 2,
+					"key": "500-2000",
+					"title": "۵۰۰ تا ۲۰۰۰ دلار",
+					"nextId": null,
+					"score": 1
+				},
+				{
+					"id": 3,
+					"key": "2000-10000",
+					"title": "۲۰۰۰ تا ۱۰,۰۰۰ دلار",
+					"nextId": null,
+					"score": 0
+				},
+				{
+					"id": 4,
+					"key": ">10000",
+					"title": "بیشتر از ۱۰,۰۰۰ دلار",
+					"nextId": null,
+					"score": 0
+				}
+			]
+		}
+	],
+	"buckets": [
+		{
+			"key": "low",
+			"range": [0, 6],
+			"badgeClass": "good",
+			"badgeText": "🟢 کنترل‌شده و حرفه‌ای",
+			"title": "دیسیپلین و ریسک‌تو خوب چیده‌ای",
+			"message": "جواب‌هات نشون می‌ده مدیریت ریسک و کنترل روانی رو تا حد خوبی رعایت می‌کنی.مشکل اصلی تو احتمالاً «تحلیل» نیست؛ بیشتر «ثبات در اجرا» و تکرار یک پلن ساده و درست است.",
+			"cta": "برای رشد سریع‌تر، کنار یک منتور بازار واقعی رو ببین. لایو تریدهای Cheragh کمک می‌کنه هر روز ورود/خروج‌های اصولی رو در عمل ببینی و دقیق‌تر و پایدارتر پیش بری.",
+			"tips": "پیشنهاد عملی: یک قانون ثابت برای روزهای بد داشته باش (مثلاً بعد از ۲ SL توقف) و ژورنال ساده‌ی تریدت رو نگه دار."
+		},
+		{
+			"key": "mid",
+			"range": [7, 14],
+			"badgeClass": "mid",
+			"badgeText": "🟡 احساسی اما قابل اصلاح",
+			"title": "باگ اصلی: لغزش احساسی بعد از ضرر",
+			"message": "این مشکل با چند قانون ساده و تکرار روزانه قابل اصلاحه؛ ولی اگر رهاش کنی، سودت رو می‌خوره. چند جواب تو نشون می‌ده گاهی بعد از ضرر وارد فاز هیجانی می‌شی یا بیش‌ازحد ترید می‌کنی. ",
+			"cta": "بهترین راه اصلاح این الگو، ترید کردن کنار یک منتوره. با لایو تریدهای Cheragh می‌تونی هر روز کنار یک تریدر باتجربه معامله کنی تا کم‌کم تصمیم‌گیری‌ات آرام و قانون‌مند بشه.",
+			"tips": "پیشنهاد عملی: برای خودت «روز توقف» تعریف کن (مثلاً ۲ SL یا ۲ معامله‌ی ناموفق)، و بعد از آن فقط تماشا/یادداشت."
+		},
+		{
+			"key": "high",
+			"range": [15, 999],
+			"badgeClass": "bad",
+			"badgeText": "🔴 پرخطر و مستعد از دست دادن حساب",
+			"title": "باگ اصلی: Overtrade + ترید انتقامی",
+			"message": "جواب‌هات می‌گه بیشتر با احساس ترید می‌کنی تا با پلن.نداشتن محدودیت برای SL یا ریسک بالا، معمولاً تریدر رو وارد چرخه‌ی «انتقام از بازار» می‌کنه و در نهایت حساب از بین می‌ره. ",
+			"cta": "قبل از اینکه دوباره زیاد ترید کنی، چند هفته کنار یک منتور فقط مسیر درست رو ببین.لایو تریدهای Cheragh کمک می‌کنه قدم‌به‌قدم دیسیپلین بسازی و از فاز هیجان خارج بشی. ",
+			"tips": "پیشنهاد عملی: قانون سخت: بعد از ۲ SL توقف کامل. اگر «حس باید ترید کنم» داشتی، همان لحظه ترید ممنوع."
+		}
+	]
+}

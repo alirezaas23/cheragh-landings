@@ -1,0 +1,57 @@
+//#region Main Content
+
+.lucky-wheel-main-content {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	width: 100%;
+	height: 100dvh;
+	padding: 10px;
+
+	.lucky-wheel-body {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+
+		.title {
+			color: #121618;
+			font-size: 28px;
+			transition: 0.5s ease;
+
+			@media (max-width: 768px) {
+				font-size: 26px;
+			}
+
+			@media (max-width: 576px) {
+				font-size: 22px;
+			}
+		}
+	}
+}
+
+//#endregion
+
+//#region Wheel Container
+
+#container {
+	position: relative;
+
+	svg {
+		width: 400px;
+		height: 400px;
+
+		#spinner {
+			fill: white;
+			font-size: 3px;
+			font-weight: bold;
+			pointer-events: none;
+		}
+
+		#pointer {
+			fill: red;
+		}
+	}
+}
+
+//#endregion

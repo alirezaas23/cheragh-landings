@@ -1,0 +1,248 @@
+@import "variables.less";
+
+//#region Variables
+
+.disable-select {
+  user-select: none;
+  -webkit-user-select: none;
+  -khtml-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+//#endregion
+
+.page-sections {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    > div {
+        width: 550px;
+    }
+}
+
+.sidebar {
+    &.sidebar-activation {
+        ul {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            li {
+                width: 50%;
+                text-align: center;
+            }
+        }
+    }
+}
+
+.activate-div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.steps {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 32px;
+    margin: 0 12px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+
+    &::before {
+        position: absolute;
+        content: '';
+        width: 50px;
+        height: 50px;
+        background-color: @white-color;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+    &:not(:last-child)::after {
+        content: '';
+        position: absolute;
+        background-image: url('/images/icons/line.svg');
+        background-size: contain;
+        height: 2px;
+        width: 100%;
+        z-index: 0;
+        top: 50%;
+        right: 65%;
+    }
+}
+
+.circle {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: @border-dotted;
+    color: @text-gray;
+    z-index: 1;
+    font-size: 14px;
+
+    &::before {
+        content: '';
+        position: absolute;
+        border: 3px solid @border-dotted;
+        width: 35px;
+        height: 35px;
+        left: -5px;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+    &.active {
+        background-color: @primary-yellow;
+        border-color: @primary-yellow;
+        color: @text-black;
+
+        &::before {
+            border-color: @primary-yellow;
+        }
+    }
+
+    &.done {
+        background-color: @secondary-yellow;
+        color: @text-black;
+
+        span {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            width: 20px !important;
+            height: 20px !important;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            border: 5px solid @secondary-yellow;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        &.done-failed {
+            background-color: @bg-error-light !important;
+
+            &::before {
+                border: 7px solid @bg-error-light !important;
+            }
+        }
+    }
+}
+
+.activate-div-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.activate-options-div {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: @bg-primary-light;
+    padding: 42px 24px;
+    border-radius: 24px;
+}
+
+.custom-activation-label {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 12px 24px;
+    border-radius: 16px;
+    background-color: @bg-secondary;
+
+    img {
+        width: 40px;
+        height: 40px;
+        position: relative;
+    }
+
+    .activation-img {
+        position: relative;
+        text-align: end;
+
+        &::before {
+            content: '';
+            position: absolute;
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            top: 22px;
+            left: 25px;
+            border-radius: 100%;
+            border: 2px solid @text-black;
+            background-color: @text-error;
+            z-index: 1;
+        }
+
+        &.active-broker-user-circle::before {
+            background-color: @text-success !important;
+        }
+    }
+
+    input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .radio-btn {
+        position: relative;
+        top: -7px;
+        right: -20px;
+        width: 20px;
+        height: 20px;
+        border: 1px solid @border-dotted;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: @white-color;
+    }
+
+    input:checked + .radio-btn {
+        background-color: @text-black;
+        border: 1px solid @text-black;
+
+        &::before {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: @white-color;
+        }
+    }
+}
+
+.bubble-overlay {
+    position: absolute;
+    left: 50%;
+    top: 25%;
+}
